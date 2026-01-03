@@ -1,0 +1,19 @@
+h1{
+    background-color: yellow;
+    border: black solid 2px;
+}
+
+
+@media(width:400px)
+{
+    h1{
+        background-color: pink;
+    }
+    div{
+        height: 100px;
+        width: 100px;
+        background-color: lavender ;
+
+    }
+    
+}

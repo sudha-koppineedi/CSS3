@@ -1,0 +1,90 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h3{
+    color: violet;
+}
+
+h1{
+    color: #b92b27;
+}
+
+#login /*id*/
+{
+    background-color: white
+}
+
+#signup{  /*id*/
+    background-color: #b92b27;
+}
+
+.upvote{  /*class*/
+   background-color: green;
+}
+
+p a{ /*descendant selector*/
+    color: purple;
+    background-color: yellow;
+}
+
+nav ul li{ /*descendant selector*/
+    color: hotpink;
+}
+
+p+ h3{ /*adjacent sibling combinator*/
+    text-decoration: underline;
+}
+
+div>input{/*child combinator*/
+    background-color:  salmon;
+
+}
+
+input[type= 'text']{ /*attribute combinator*/
+    color: red;
+
+}
+
+input[type='password']{
+    color: green;
+}
+
+button:hover{
+    background-color: black;
+    color: white;
+}
+
+h3:hover{
+    text-decoration: none;
+}
+
+button:active{ /*click*/
+    background: pink;
+}
+
+input[type="radio"]:checkedn+ radio{
+    color: red;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+h1::first-letter{
+
+    color: green;
+}
+
+p::first-line{
+    text-decoration: line-through;
+}
+
+p::selection{
+    background-color: rgb(131, 214, 131);
+
+}
+
+h3{
+    background-color: #b92b27;
+}
+h3{
+    background-color: aquamarine;
+}

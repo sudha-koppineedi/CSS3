@@ -1,0 +1,24 @@
+h1{
+    text-align: center;
+    letter-spacing: 15px;
+  
+    text-decoration: red dotted underline;
+    font-family: sans-serif;
+}
+h3{
+    text-align: start;
+}
+
+p{
+    font-weight: 500;
+    line-height: 2;
+}
+h2{
+      text-decoration-line: line-through;
+      letter-spacing: 5px;
+      font-family: impact;
+}
+
+a{
+    text-decoration: dotted;
+}
